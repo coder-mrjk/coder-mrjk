@@ -14,8 +14,8 @@ I'm a student inventor in Tamil Nadu, India. I started three separate startups:
 |---|---|
 | **[SegreGo](https://github.com/coder-mrjk/segrego)** | A robot that comes to your door and sorts your waste. It recognises an item in about 41 milliseconds, on the robot itself and without internet. Built with a teammate |
 | **[KX Auth](https://github.com/KarthixLabs/kx-auth)** | One sign-in for all KarthiX Labs apps, with passkeys and OpenID Connect. [See how it works](https://github.com/KarthixLabs/kx-auth/blob/main/docs/how-it-works.md) |
-| **[KX Mapla](https://kx-mapla.vercel.app)** | An AI friend for the browser. Chats are locked on your device before they sync, so the server can't read them |
-| **KriX OS** | A desktop system for PCs, built on Debian. Coming soon |
+| **[KX Mapla](https://kx-mapla.vercel.app)** | An AI friend for the browser. Chats are locked on your device before they sync, so the server can't read them. [See what it can do](https://github.com/KarthixLabs/kx-mapla) |
+| **[KriX OS](https://github.com/KarthixLabs/krix-os)** | A desktop system for PCs with AI in every part, built on Debian. Coming soon |
 | **[PIGEON](https://ai-pigeon.web.app)** | A chat app with an AI assistant built in |
 | **[KrishiGuard](https://agro-safe.web.app)** and **[FreshPath Link](https://freshpath-link.web.app)** | The first two projects of AgroSafe |
 
